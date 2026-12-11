@@ -1,0 +1,1 @@
+"""Course waitlist service package."""
